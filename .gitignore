@@ -1,0 +1,66 @@
+# Visual Studio .gitignore
+# https://github.com/github/gitignore/blob/master/VisualStudio.gitignore
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+bld/
+[Bb]in/
+[Oo]bj/
+out/
+
+# Visual Studio 2015/2017/2019/2022 cache/options directory
+.vs/
+# Unreal Engine generated offline portion of the solution
+.vsconfig
+
+# Others
+*.VC.db
+*.VC.opendb
+*.VC.db-shm
+*.VC.db-wal
+*.sln.doccache
+*.suo
+*.user
+*.userosscache
+*.sln.suo
+
+# Project specific
+ipch/
+*.aps
+*.ncb
+*.opendb
+*.pdb
+*.sdk
+*.sdf
+*.suo
+*.tlog
+*.log
+*.ilk
+*.idb
+*.obj
+*.pch
+*.res
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.rsp
+*.pgc
+*.pgd
+*.comp
+*.listing
+*.memory
+*.x64
+*.x86
+*.build.7z
+*.zip
+*.rar
+*.7z
+
+# Ignore the ZIP file seen in the directory
+berserk_[unknowncheats.me]_.zip
